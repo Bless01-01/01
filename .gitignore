@@ -31,3 +31,11 @@ unpackage/
 
 # Project memories (Claude)
 **/memory/
+
+# Go
+backend/server
+backend/cmd/server/server
+*.exe
+*.test
+*.out
+vendor/

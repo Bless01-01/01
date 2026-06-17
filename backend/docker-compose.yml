@@ -1,0 +1,44 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: le0lvj-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: le0lvj
+      POSTGRES_USER: le0lvj
+      POSTGRES_PASSWORD: le0lvj123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - le0lvj-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U le0lvj -d le0lvj"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: le0lvj-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - le0lvj-net
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  le0lvj-net:
+    driver: bridge
