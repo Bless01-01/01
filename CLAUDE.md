@@ -60,7 +60,7 @@ le0lvj/
 ├── CLAUDE.md              # 项目级 CLAUDE 指引
 ├── README.md              # 项目说明文档
 ├── .gitignore
-├── 1715乐龄旅居老龄定制旅游小程序 产品需求说明书 V2.0.docx  # PRD
+├── 1715乐龄旅居老龄定制旅游小程序 产品需求说明书 V2.0.docx  # PRD 文档
 │
 ├── backend/               # 后端服务 (Go/Gin/PostgreSQL)
 │   ├── CLAUDE.md          # 后端专用指引
@@ -170,4 +170,4 @@ le0lvj/
 - [小程序端开发文档](./frontend/miniapp/DEV.md)
 - [PC 端开发文档](./frontend/pc/DEV.md)
 - [后端开发文档](./backend/DEV.md)
-- [产品需求说明书](./1715%E4%B9%90%E9%BE%84%E6%97%85%E5%B1%85%E8%80%81%E9%BE%84%E5%AE%9A%E5%88%B6%E6%97%85%E6%B8%B8%E5%B0%8F%E7%A8%8B%E5%BA%8F%20%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E%E4%B9%A6%20V2.0.docx)
+- [产品需求说明书 V2.0](./1715乐龄旅居老龄定制旅游小程序 产品需求说明书 V2.0.docx)
